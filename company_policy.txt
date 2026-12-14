@@ -1,0 +1,21 @@
+Leave Policy:
+Full-time employees receive 15 days of paid annual leave and 10 days of paid sick leave per calendar year.
+Sick leave for more than 2 consecutive days requires a medical certificate.
+Annual leave requests should be submitted at least 5 working days in advance.
+
+Remote Work Policy:
+Employees may work remotely up to 2 days per week with team lead approval.
+Core working hours are from 10:00 AM to 4:00 PM so team members remain available for meetings and collaboration.
+
+Refund and Support Policy:
+Customers can request a full refund within 14 days of purchase if the product is unused and in original condition.
+Support tickets are prioritized based on severity: high-severity issues receive a response within 2 hours, while standard inquiries are answered within 24 hours.
+
+
+Expense Reimbursement Policy:
+Employees can claim reimbursement for approved work-related travel, client meals, and software subscriptions within 15 days of the expense date.
+All claims above $50 require an itemized receipt uploaded to the finance portal.
+
+IT Security Policy:
+Employees must use a minimum 12-character password and enable two-factor authentication (2FA) on all company accounts.
+Company laptops must not be connected to unsecured public Wi-Fi networks without an active corporate VPN.
