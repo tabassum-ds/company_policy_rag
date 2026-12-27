@@ -1,4 +1,0 @@
-google-genai
-langchain
-scikit-learn
-python-dotenv
